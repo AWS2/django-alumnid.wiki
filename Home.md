@@ -1,1 +1,1 @@
-Coming soon
+Con este proyecto conseguirás montar una aplicación en Django en la que podrás hacer login mediante el sistema de autentificación de google a través de Gmail con Django Oauth.
