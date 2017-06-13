@@ -30,7 +30,7 @@ Un cop dins seguirem els següents passos:
 2. Habilitar API -> Google+ API
 3. A la secció de la esquerra entrem a "credencials"
 4. Crear credencials -> ID de client OAuth -> web
-5. Pero probar-ho a local posem a "Origen de javascript autoritzats" -> http://localhost:8000
+5. Per a probar-ho a local posem a "Origen de javascript autoritzats" -> http://localhost:8000
 6. A "URIs de redireccionament autoritzats" -> http://localhost:8000/api/v1/complete/google-oauth2/
 
 Un cop fet aquest pasos et surtirá una pantalla amb els codis que hauràs de guardar ("ID de client" i "secret de client")
