@@ -20,12 +20,6 @@ django-admin startproject mysite
 cd mysite
 ```
 
-Apliquem les migracions.
-
-```
-python manage.py migrate
-```
-
 Creem l'aplicació de Django i entrem dins.
 
 ```
@@ -294,4 +288,29 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/1.11/howto/static-files/
 
 STATIC_URL = '/static/'
+```
+
+Bé, un cop hem fet les configuracions necessaries toca crear l'arxiu que he dit abans on aniran els credencials
+
+```
+touch keys.py
+```
+
+>keys.py
+
+```python
+SOCIAL_AUTH_GOOGLE_OAUTH2_KEY = '123456789098-gd73nd7f3nfosyfje7mfindnsb3nepmg9enwsdm3r.apps.googleusercontent.com'
+SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET = 'BVY7Vb7VCy-FFDF65f7_df6fFU'
+```
+
+Aquest son codis d'exemple que no funcionen pero tot l'esquelet del projecte ya estaría montat properament, podem veure que la cosa ya "funcionaría" tornant cap enrere, fent les migracions i arrencant l'aplicació.
+
+```
+cd ..
+python manage.py migrate
+python manage.py runserver
+```
+
+```
+IN PROGRESS
 ```
