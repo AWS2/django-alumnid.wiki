@@ -311,6 +311,27 @@ python manage.py migrate
 python manage.py runserver
 ```
 
+Ara ja podem arrencar l'aplicació però quan intentem fer login no podem perquè no tenim els credencials així que conseguir aquests codis és l'únic que ens queda!
+
+El primer que farem serà anar a la [Google Developers Console](https://console.developers.google.com).
+
+Un cop dins seguirem els següents passos:
+
+1. Seleccionem o creem un projecte
+2. Habilitar API -> Google+ API
+3. A la secció de la esquerra entrem a "credencials"
+4. Crear credencials -> ID de client OAuth -> web
+5. Per a probar-ho a local posem a "Origen de javascript autoritzats" -> http://localhost:8000
+6. A "URIs de redireccionament autoritzats" -> http://localhost:8000/api/v1/complete/google-oauth2/
+
+Un cop fet aquest pasos et surtirà una pantalla amb els codis que hauràs de guardar ("ID de client" i "secret de client").
+
+El següent que haurem de fer serà posar a la nostra aplicació aquest codis, així que ens hanem al fitxer 'keys.py' que hem creat abans.
+
+Un cop dins modifiquem el contingut de les variables per els codis que ens han donat, a SOCIAL_AUTH_GOOGLE_OAUTH2_KEY posem el "ID de client" i a SOCIAL_AUTH_GOOGLE_OAUTH2_SECRET posem el "secret de client".
+
+Ara ja tenim tot el necessari per executar l'aplicació! Així que només ens queda posar al terminal:
+
 ```
-IN PROGRESS
+python manage.py runserver
 ```
